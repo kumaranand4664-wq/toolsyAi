@@ -1,5 +1,4 @@
-[deepseek_html_20250728_b3d76a-1-1 (1).html](https://github.com/user-attachments/files/21956731/deepseek_html_20250728_b3d76a-1-1.1.html)
-<!DOCTYPE html>
+
 <html lang="en">
 <head>
     <meta charset="UTF-8">
